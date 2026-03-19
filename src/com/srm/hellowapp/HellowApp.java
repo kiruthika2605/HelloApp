@@ -1,9 +1,13 @@
-package com.srm.hellowapp;
+public class HelloApp {
+    public static void main(String[] args) {
+        String name;
 
-public class HellowApp {
+        if (args.length > 0) {
+            name = args[0];
+        } else {
+            name = "World";
+        }
 
-	public static void main(String[] args) {
-		String name=args[0];
-		System.out.println("Hello ," + name + "!");
-	}
+        System.out.println("Hello " + name);
+    }
 }
